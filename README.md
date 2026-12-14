@@ -234,4 +234,3 @@ Thus, the program was implemented and executed successfully, and the required ou
   Stop
 # Result:
   Thus, the program was implemented and executed successfully, and the required output was obtained.
-
